@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://right-to-a-safe-future.github.io/sitemap.xml
